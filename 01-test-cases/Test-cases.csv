@@ -1,0 +1,15 @@
+﻿TC ID;TC_0001;;;;;
+Created by;Miroslav;;;;;
+Reviewed by;;;;;;
+Priority;High;;;;;
+Pre requisites;OperaGX browser should be installed;;;;;
+;;;;;;
+Title;Verify login is succesfull only with correct information;;;;;
+Description;;;;;;
+Executed by;Miroslav;;;;;
+Executed date;11.12.2026;;;;;
+;;;;;;
+Step  #;Test step;Test data;Expected result;Actual result;Execution details (Pass/Fail/Blocked/OnHold);Comments
+1;Launch the website URL in OperaGX browser;https://www.saucedemo.com;Website should launch succesfully;As expected;Pass;
+2;Insert incorrect username and password into the correlating fields;;Website should not let you login with incorrect information;As expected;Pass;
+;;;;As expected;Pass;
